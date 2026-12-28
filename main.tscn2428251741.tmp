@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bb2eexo34suhu"]
+
+[ext_resource type="AudioStream" uid="uid://d2csk8axrfnns" path="res://16-Bit Beat Em All _Clement Panchout.wav" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://c87mj15hbjo8e" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cpl874di6h5nq" path="res://down.tscn" id="3_h2yge"]
+
+[sub_resource type="GDScript" id="GDScript_1bvp3"]
+script/source = "extends AudioStreamPlayer
+@export var bpm = 120
+var beat := 0.0
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+		
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	beat = get_playback_position() * bpm / 60
+"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gekiu"]
+radius = 284.01584
+
+[node name="main" type="Node2D" unique_id=1423914643]
+script = ExtResource("1_h2yge")
+
+[node name="Conductor" type="AudioStreamPlayer" parent="." unique_id=1544904218]
+stream = ExtResource("1_0xm2m")
+autoplay = true
+script = SubResource("GDScript_1bvp3")
+
+[node name="detector" type="Node2D" parent="." unique_id=1889433655]
+
+[node name="Area2D" type="Area2D" parent="detector" unique_id=523171104]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="detector/Area2D" unique_id=1111049701]
+position = Vector2(0, 371)
+shape = SubResource("CircleShape2D_gekiu")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="detector/Area2D" unique_id=740519796]
+position = Vector2(1278, 368)
+shape = SubResource("CircleShape2D_gekiu")
+
+[node name="Button" parent="." unique_id=2048759983 instance=ExtResource("3_h2yge")]
+position = Vector2(181, 129)

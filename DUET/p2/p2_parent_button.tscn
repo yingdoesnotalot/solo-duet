@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ccuahmjc3jie"]
+
+[ext_resource type="Script" uid="uid://drr6k0d3jk72y" path="res://DUET/p2/p2_parent_button.gd" id="1_l5o7v"]
+[ext_resource type="Texture2D" uid="uid://bu4l2uurrkd3c" path="res://DUET/target.png" id="2_kkou7"]
+
+[node name="p2_button" type="Node2D" unique_id=2093177187]
+script = ExtResource("1_l5o7v")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1174259714]
+position = Vector2(-2, 0)
+scale = Vector2(2, 2.014)
+texture = ExtResource("2_kkou7")

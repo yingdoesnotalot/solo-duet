@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cslas023rg7bv"]
+
+[ext_resource type="PackedScene" uid="uid://bf15n5opuv3gn" path="res://DUET/generator.tscn" id="1_38nof"]
+[ext_resource type="PackedScene" uid="uid://bejnfokw0k15l" path="res://DUET/p1/left.tscn" id="2_agebw"]
+
+[node name="generator_left" unique_id=1752350746 instance=ExtResource("1_38nof")]
+scene_to_instance = ExtResource("2_agebw")

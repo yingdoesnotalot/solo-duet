@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bb2eexo34suhu"]
+
+[ext_resource type="Script" uid="uid://c87mj15hbjo8e" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cslas023rg7bv" path="res://generator_left.tscn" id="3_lquwl"]
+[ext_resource type="PackedScene" uid="uid://bn6vo373bsmad" path="res://generator_right.tscn" id="4_7mycd"]
+[ext_resource type="PackedScene" uid="uid://cqodm3a15vdec" path="res://generator_2left.tscn" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://vcdjd8advxpa" path="res://generator_2right.tscn" id="5_7mycd"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gekiu"]
+radius = 284.01584
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_itws6"]
+radius = 279.48523
+
+[node name="main" type="Node2D" unique_id=1423914643]
+script = ExtResource("1_h2yge")
+
+[node name="p1_detector" type="Node2D" parent="." unique_id=1889433655]
+
+[node name="Area2D" type="Area2D" parent="p1_detector" unique_id=523171104]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="p1_detector/Area2D" unique_id=1111049701]
+position = Vector2(0, 371)
+shape = SubResource("CircleShape2D_gekiu")
+
+[node name="p2_detector" type="Node2D" parent="." unique_id=781273492]
+
+[node name="Area2D" type="Area2D" parent="p2_detector" unique_id=1861263017]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="p2_detector/Area2D" unique_id=1728140791]
+position = Vector2(1280, 371)
+shape = SubResource("CircleShape2D_itws6")
+
+[node name="generator_left" parent="." unique_id=1095560460 instance=ExtResource("3_lquwl")]
+position = Vector2(631, 453)
+
+[node name="generator_right" parent="." unique_id=1904316377 instance=ExtResource("4_7mycd")]
+position = Vector2(630, 309)
+
+[node name="generator_2left" parent="." unique_id=1752350746 instance=ExtResource("4_lquwl")]
+position = Vector2(629, 453)
+
+[node name="generator_2right" parent="." unique_id=1988670852 instance=ExtResource("5_7mycd")]
+position = Vector2(629, 309)

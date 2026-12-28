@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bf15n5opuv3gn"]
+
+[ext_resource type="Script" uid="uid://cqhvikvcll1iw" path="res://DUET/generator.gd" id="1_r36sx"]
+[ext_resource type="PackedScene" uid="uid://d3hg47mrakvfv" path="res://DUET/p1/right.tscn" id="2_k6sox"]
+
+[node name="generator" type="Node2D" unique_id=1752350746]
+script = ExtResource("1_r36sx")
+scene_to_instance = ExtResource("2_k6sox")

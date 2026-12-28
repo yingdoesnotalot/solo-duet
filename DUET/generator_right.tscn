@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bn6vo373bsmad"]
+
+[ext_resource type="PackedScene" uid="uid://bf15n5opuv3gn" path="res://DUET/generator.tscn" id="1_l74jf"]
+
+[node name="generator_right" unique_id=1752350746 instance=ExtResource("1_l74jf")]

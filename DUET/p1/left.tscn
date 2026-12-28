@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bejnfokw0k15l"]
+
+[ext_resource type="PackedScene" uid="uid://cd24pr4r0uouh" path="res://DUET/p1/parent_button.tscn" id="1_ugf6b"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gekiu"]
+radius = 35.0
+
+[node name="Button" unique_id=2048759983 instance=ExtResource("1_ugf6b")]
+
+[node name="left" type="Area2D" parent="." index="1" unique_id=408300208]
+collision_layer = 2
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="left" index="0" unique_id=1914124372]
+position = Vector2(0, 2)
+shape = SubResource("CircleShape2D_gekiu")
